@@ -1,0 +1,36 @@
+.home {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+  margin-bottom: 200px;
+
+  &__header {
+    display: flex;                  
+    justify-content: space-between;  
+    align-items: center;           
+    margin-bottom: 24px;
+  }
+
+  &__title {
+    font-size: 32px;
+    font-weight: bold;
+    padding-bottom: 12px;
+    margin: 0;                     
+  }
+
+  &__nav {
+    display: flex;                  
+    gap: 16px;
+
+    a {
+      font-size: 14px;
+      text-transform: uppercase;
+      text-decoration: none;
+      color: #000;
+
+      &:hover {
+        color: #007bff;             
+      }
+    }
+  }
+}
